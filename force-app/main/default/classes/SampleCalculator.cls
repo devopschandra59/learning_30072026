@@ -24,3 +24,4 @@ public with sharing class SampleCalculator {
         return 'Hello, ' + name + '!';
     }
 }
+ 
