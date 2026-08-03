@@ -13,7 +13,8 @@ deploy-options.json
 
 # LWC Jest coverage reports
 coverage/
-
+.github/
+.env
 # Logs
 logs
 *.log
@@ -41,6 +42,8 @@ $RECYCLE.BIN/
 
 # Local environment variables
 .env
+ignore vs code settings
+.vscode/
 
 # Python Salesforce Functions
 **/__pycache__/
