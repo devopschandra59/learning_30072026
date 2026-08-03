@@ -12,4 +12,4 @@ package.xml
 **/__tests__/**
 
 node_modules/
-force-app\main\default\classes\SampleCalculator.cls
+force-app/main/default/classes/SampleCalculator.cls
